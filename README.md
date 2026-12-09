@@ -4,7 +4,7 @@
 
 In a letter from Warsaw to his son, Jan Jędrzej Józef Borch warns of possible danger over the Neapolitan affair. The five-line cipher passage is French, with French clear-text bridges in the otherwise Polish letter. The words directly read include the king of Spain, the queen, Hungary, intrigue, imprisonment, secrecy and the sea. Exact connectives and several verbs are doubtful; the letter records a warning, not an event that necessarily occurred.
 
-**Zenodo DOI:** pending.
+**Zenodo DOI:** [10.5281/zenodo.24999567](https://doi.org/10.5281/zenodo.24999567) (all versions; v1.0.0 is [10.5281/zenodo.24999568](https://doi.org/10.5281/zenodo.24999568)).
 
 ## Manuscript and texts
 
