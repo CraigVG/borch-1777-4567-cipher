@@ -1,0 +1,3775 @@
+{
+  "system": "Borch family numeral code; independently transcribed interlinear gloss plus documented prior sibling keys",
+  "grades": {
+    "D": "directly examined contemporary alignment",
+    "P": "prior proposed sibling key with attestation reported in PRs; not deemed vetted",
+    "E": "ambiguous or unverified/null hypothesis; not countable"
+  },
+  "key": {
+    "2": {
+      "primary": "r",
+      "values": {
+        "r": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, r). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04b, contemporary aligned reading, 868 534 518 660 2 630 = un da n ge r no"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10a, contemporary aligned reading, 2 83 242 655 = r s on ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15b, contemporary aligned reading, 83 502 523 841 2 = s am mu se r"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.16, contemporary aligned reading, 626 608 801 2 88 184 = fa it pa r t d"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18a, contemporary aligned reading, 14 88 828 88 2 612 = e t re t r es"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "3": {
+      "primary": "l",
+      "values": {
+        "l": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, l). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            }
+          ]
+        }
+      }
+    },
+    "4": {
+      "primary": "f",
+      "values": {
+        "f": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, f). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p586 row6 4 146 841 = fuse completing refuse, clear wrapper p589"
+            }
+          ]
+        }
+      }
+    },
+    "5": {
+      "primary": "z",
+      "values": {
+        "z": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, z). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "8": {
+      "primary": "reine",
+      "values": {
+        "re": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, re). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        },
+        "reine": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "D",
+              "source": "rkps90 p586 row6 ...801 2 683 148 682 8 686... = parlé à la Reine et; clear wrapper p589 exact phrase. Prior PR's re syllable remains P, not erased."
+            }
+          ]
+        }
+      }
+    },
+    "9": {
+      "primary": "u",
+      "values": {
+        "u": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, u). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "10": {
+      "primary": "au",
+      "values": {
+        "au": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, au). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.08, contemporary aligned reading, 10 841 83 = au se s"
+            }
+          ]
+        }
+      }
+    },
+    "12": {
+      "primary": "o",
+      "values": {
+        "o": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, o). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "14": {
+      "primary": "e",
+      "values": {
+        "e": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, e). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11a, contemporary aligned reading, 83 14 504 = s e in"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13b, contemporary aligned reading, 536 83 14 504 = de s e in"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17a, contemporary aligned reading, 668 14 = bo e"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18a, contemporary aligned reading, 14 88 828 88 2 612 = e t re t r es"
+            }
+          ]
+        }
+      }
+    },
+    "15": {
+      "primary": "g",
+      "values": {
+        "g": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, g). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p586 row7 654 3 15 828 = malgre, clear wrapper p589"
+            }
+          ]
+        }
+      }
+    },
+    "16": {
+      "primary": "roi",
+      "values": {
+        "roi": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, roi). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            }
+          ]
+        }
+      }
+    },
+    "18": {
+      "primary": "roi",
+      "values": {
+        "roi": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, roi). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.03, contemporary aligned reading, 543 18 184 360 = du roi d espagne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.12a, contemporary aligned reading, 518 18 = n roi"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            }
+          ]
+        }
+      }
+    },
+    "21": {
+      "primary": "e",
+      "values": {
+        "e": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, e). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            }
+          ]
+        }
+      }
+    },
+    "22": {
+      "primary": "w",
+      "values": {
+        "w": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, w). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "25": {
+      "primary": "ou",
+      "values": {
+        "ou": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (wrapper_p589, o). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p586 row12 25 890 2 88 = ouvert, clear wrapper p589"
+            }
+          ]
+        }
+      }
+    },
+    "26": {
+      "primary": "a",
+      "values": {
+        "a": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, a). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            }
+          ]
+        }
+      }
+    },
+    "35": {
+      "primary": "i",
+      "values": {
+        "i": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, i). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            }
+          ]
+        }
+      }
+    },
+    "38": {
+      "primary": "ju",
+      "values": {
+        "ju": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ju). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "45": {
+      "primary": "son",
+      "values": {
+        "son": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, son). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            }
+          ]
+        }
+      }
+    },
+    "46": {
+      "primary": "x",
+      "values": {
+        "x": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, x). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "48": {
+      "primary": "b",
+      "values": {
+        "b": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, b). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18b, contemporary aligned reading, 518 630 826 48 683 = n no ra b le"
+            }
+          ]
+        }
+      }
+    },
+    "58": {
+      "primary": "v",
+      "values": {
+        "v": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, v). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "59": {
+      "primary": "p",
+      "values": {
+        "p": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, p). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            }
+          ]
+        }
+      }
+    },
+    "64": {
+      "primary": "ja",
+      "values": {
+        "ja": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (wrapper_p589, j). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            }
+          ]
+        }
+      }
+    },
+    "69": {
+      "primary": "ai",
+      "values": {
+        "ai": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ai). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "83": {
+      "primary": "s",
+      "values": {
+        "s": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, s). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.01, contemporary aligned reading, 83 512 = s cu"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.08, contemporary aligned reading, 10 841 83 = au se s"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09a, contemporary aligned reading, 839 518 83 = sa n s"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10a, contemporary aligned reading, 2 83 242 655 = r s on ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11a, contemporary aligned reading, 83 14 504 = s e in"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13b, contemporary aligned reading, 536 83 14 504 = de s e in"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.14, contemporary aligned reading, 839 518 83 831 = sa n s ri"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15b, contemporary aligned reading, 83 502 523 841 2 = s am mu se r"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19a, contemporary aligned reading, 534 518 83 682 = da n s la"
+            }
+          ]
+        }
+      }
+    },
+    "88": {
+      "primary": "t",
+      "values": {
+        "t": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, t). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.16, contemporary aligned reading, 626 608 801 2 88 184 = fa it pa r t d"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18a, contemporary aligned reading, 14 88 828 88 2 612 = e t re t r es"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18a, contemporary aligned reading, 14 88 828 88 2 612 = e t re t r es"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "90": {
+      "primary": "pologne",
+      "values": {
+        "pologne": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, pologne). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "99": {
+      "primary": "a",
+      "values": {
+        "a": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, a). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            }
+          ]
+        }
+      }
+    },
+    "112": {
+      "primary": "m",
+      "values": {
+        "m": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, m). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "115": {
+      "primary": "i",
+      "values": {
+        "i": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, i). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.06, contemporary aligned reading, 828 115 655 = re i ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.12b, contemporary aligned reading, 823 115 = qu i"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            }
+          ]
+        }
+      }
+    },
+    "116": {
+      "primary": "au",
+      "values": {
+        "au": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, au). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            }
+          ]
+        }
+      }
+    },
+    "122": {
+      "primary": "m",
+      "values": {
+        "m": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, m). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            }
+          ]
+        }
+      }
+    },
+    "130": {
+      "primary": "c",
+      "values": {
+        "c": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, c). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.07, contemporary aligned reading, 250 130 526 = les c h"
+            }
+          ]
+        }
+      }
+    },
+    "146": {
+      "primary": "u",
+      "values": {
+        "u": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, u). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "148": {
+      "primary": "a",
+      "values": {
+        "a": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (wrapper_p589, e). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            }
+          ]
+        }
+      }
+    },
+    "154": {
+      "primary": "officier",
+      "values": {
+        "officier": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, officier). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "163": {
+      "primary": "i",
+      "values": {
+        "i": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, i). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "180": {
+      "primary": "ie",
+      "values": {
+        "ie": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ie). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            }
+          ]
+        }
+      }
+    },
+    "184": {
+      "primary": "d",
+      "values": {
+        "d": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, d). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.03, contemporary aligned reading, 543 18 184 360 = du roi d espagne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.16, contemporary aligned reading, 626 608 801 2 88 184 = fa it pa r t d"
+            }
+          ]
+        }
+      }
+    },
+    "189": {
+      "primary": "ye",
+      "values": {
+        "ye": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ye). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "221": {
+      "primary": "prince",
+      "values": {
+        "prince": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, prince). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "222": {
+      "primary": "e",
+      "values": {
+        "e": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, e). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            }
+          ]
+        }
+      }
+    },
+    "233": {
+      "primary": "turin",
+      "values": {
+        "turin": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, turin). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            }
+          ]
+        }
+      }
+    },
+    "234": {
+      "primary": "u",
+      "values": {
+        "u": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (posthoc_v2, u). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "242": {
+      "primary": "on",
+      "values": {
+        "on": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, on). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10a, contemporary aligned reading, 2 83 242 655 = r s on ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            }
+          ]
+        }
+      }
+    },
+    "250": {
+      "primary": "les",
+      "values": {
+        "les": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, les). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.07, contemporary aligned reading, 250 130 526 = les c h"
+            }
+          ]
+        }
+      }
+    },
+    "268": {
+      "primary": "polonois",
+      "values": {
+        "polonois": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, polonois). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "269": {
+      "primary": "naples",
+      "values": {
+        "naples": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, naples). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "290": {
+      "primary": "ministre",
+      "values": {
+        "ministre": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ministre). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "321": {
+      "primary": "litvanie",
+      "values": {
+        "litvanie": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, litvanie). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "336": {
+      "primary": "general",
+      "values": {
+        "general": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, general). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "424": {
+      "primary": "plus",
+      "values": {
+        "plus": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, plus). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "482": {
+      "primary": "af",
+      "values": {
+        "af": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, af). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "501": {
+      "primary": "ac",
+      "values": {
+        "ac": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ac). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "502": {
+      "primary": "am",
+      "values": {
+        "am": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, am). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15b, contemporary aligned reading, 83 502 523 841 2 = s am mu se r"
+            }
+          ]
+        }
+      }
+    },
+    "504": {
+      "primary": "in",
+      "values": {
+        "in": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, in). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11a, contemporary aligned reading, 83 14 504 = s e in"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13b, contemporary aligned reading, 536 83 14 504 = de s e in"
+            }
+          ]
+        }
+      }
+    },
+    "505": {
+      "primary": "ou",
+      "values": {
+        "ou": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ou). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "510": {
+      "primary": "amour",
+      "values": {
+        "amour": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, amour). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            }
+          ]
+        }
+      }
+    },
+    "512": {
+      "primary": "cu",
+      "values": {
+        "cu": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, cu). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.01, contemporary aligned reading, 83 512 = s cu"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            }
+          ]
+        }
+      }
+    },
+    "516": {
+      "primary": "he",
+      "values": {
+        "he": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (wrapper_p589, ch). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "518": {
+      "primary": "n",
+      "values": {
+        "n": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, n). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04b, contemporary aligned reading, 868 534 518 660 2 630 = un da n ge r no"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09a, contemporary aligned reading, 839 518 83 = sa n s"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10b, contemporary aligned reading, 654 623 518 543 608 = ma co n du it"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.12a, contemporary aligned reading, 518 18 = n roi"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.14, contemporary aligned reading, 839 518 83 831 = sa n s ri"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18b, contemporary aligned reading, 518 630 826 48 683 = n no ra b le"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19a, contemporary aligned reading, 534 518 83 682 = da n s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.20, contemporary aligned reading, 828 623 518 522 602 839 = re co n na is sa"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "521": {
+      "primary": "th",
+      "values": {
+        "th": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, th). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "522": {
+      "primary": "na",
+      "values": {
+        "na": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, na). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.20, contemporary aligned reading, 828 623 518 522 602 839 = re co n na is sa"
+            }
+          ]
+        }
+      }
+    },
+    "523": {
+      "primary": "mu",
+      "values": {
+        "mu": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, mu). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15b, contemporary aligned reading, 83 502 523 841 2 = s am mu se r"
+            }
+          ]
+        }
+      }
+    },
+    "525": {
+      "primary": "me",
+      "values": {
+        "me": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, me). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04a, contemporary aligned reading, 654 602 538 525 = ma is ie me"
+            }
+          ]
+        }
+      }
+    },
+    "526": {
+      "primary": "h",
+      "values": {
+        "h": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (crib_p518); #1496 SIGN-MAP.tsv (wrapper_p589, ch). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.07, contemporary aligned reading, 250 130 526 = les c h"
+            }
+          ]
+        }
+      }
+    },
+    "531": {
+      "primary": "mo",
+      "values": {
+        "mo": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, mo). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        },
+        "ho": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "rkps90 p519.18, marginal gloss ho before n no ra b le, numeral resembles 531; possible polyphony or transcription ambiguity; not credited"
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p519.18 the interlinear word after tres is 531 518 630 826 48 683 with ho n no ra b le visibly glossed. Numeral 531 also elsewhere clearly mo; retain both, no global replacement."
+            }
+          ]
+        }
+      }
+    },
+    "532": {
+      "primary": "mi",
+      "values": {
+        "mi": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, mi). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "534": {
+      "primary": "da",
+      "values": {
+        "da": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, da). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04b, contemporary aligned reading, 868 534 518 660 2 630 = un da n ge r no"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19a, contemporary aligned reading, 534 518 83 682 = da n s la"
+            }
+          ]
+        }
+      }
+    },
+    "536": {
+      "primary": "de",
+      "values": {
+        "de": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, de). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10c, contemporary aligned reading, 659 536 = ce de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13b, contemporary aligned reading, 536 83 14 504 = de s e in"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "538": {
+      "primary": "ie",
+      "values": {
+        "ie": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ie). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04a, contemporary aligned reading, 654 602 538 525 = ma is ie me"
+            }
+          ]
+        }
+      }
+    },
+    "540": {
+      "primary": "an",
+      "values": {
+        "an": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, an). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "543": {
+      "primary": "du",
+      "values": {
+        "du": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, du). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.03, contemporary aligned reading, 543 18 184 360 = du roi d espagne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10b, contemporary aligned reading, 654 623 518 543 608 = ma co n du it"
+            }
+          ]
+        }
+      }
+    },
+    "544": {
+      "primary": "di",
+      "values": {
+        "di": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, di). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15a, contemporary aligned reading, 591 544 828 = en di re"
+            }
+          ]
+        }
+      }
+    },
+    "546": {
+      "primary": "ob",
+      "values": {
+        "ob": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ob). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "549": {
+      "primary": "do",
+      "values": {
+        "do": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, do). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "582": {
+      "primary": "il",
+      "values": {
+        "il": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (posthoc_v2, il). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "584": {
+      "primary": "of",
+      "values": {
+        "of": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, of). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "585": {
+      "primary": "im",
+      "values": {
+        "im": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, im). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "589": {
+      "primary": "as",
+      "values": {
+        "as": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, as). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "591": {
+      "primary": "en",
+      "values": {
+        "en": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, en). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15a, contemporary aligned reading, 591 544 828 = en di re"
+            }
+          ]
+        }
+      }
+    },
+    "601": {
+      "primary": "ir",
+      "values": {
+        "ir": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ir). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "602": {
+      "primary": "is",
+      "values": {
+        "is": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, is). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04a, contemporary aligned reading, 654 602 538 525 = ma is ie me"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.20, contemporary aligned reading, 828 623 518 522 602 839 = re co n na is sa"
+            }
+          ]
+        }
+      }
+    },
+    "603": {
+      "primary": "av",
+      "values": {
+        "av": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, av). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "605": {
+      "primary": "er",
+      "values": {
+        "er": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, er). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            }
+          ]
+        }
+      }
+    },
+    "608": {
+      "primary": "it",
+      "values": {
+        "it": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, it). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10b, contemporary aligned reading, 654 623 518 543 608 = ma co n du it"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.16, contemporary aligned reading, 626 608 801 2 88 184 = fa it pa r t d"
+            }
+          ]
+        }
+      }
+    },
+    "610": {
+      "primary": "pi",
+      "values": {
+        "pi": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, pi). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            }
+          ]
+        }
+      }
+    },
+    "612": {
+      "primary": "es",
+      "values": {
+        "es": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, es). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18a, contemporary aligned reading, 14 88 828 88 2 612 = e t re t r es"
+            }
+          ]
+        }
+      }
+    },
+    "623": {
+      "primary": "co",
+      "values": {
+        "co": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, co). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10b, contemporary aligned reading, 654 623 518 543 608 = ma co n du it"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.20, contemporary aligned reading, 828 623 518 522 602 839 = re co n na is sa"
+            }
+          ]
+        }
+      }
+    },
+    "624": {
+      "primary": "ci",
+      "values": {
+        "ci": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (train_v1, e). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "625": {
+      "primary": "go",
+      "values": {
+        "go": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (posthoc_v2, go). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "626": {
+      "primary": "fa",
+      "values": {
+        "fa": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, fa). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.16, contemporary aligned reading, 626 608 801 2 88 184 = fa it pa r t d"
+            }
+          ]
+        }
+      }
+    },
+    "630": {
+      "primary": "no",
+      "values": {
+        "no": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, no). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04b, contemporary aligned reading, 868 534 518 660 2 630 = un da n ge r no"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18b, contemporary aligned reading, 518 630 826 48 683 = n no ra b le"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            }
+          ]
+        }
+      }
+    },
+    "631": {
+      "primary": "hu",
+      "values": {
+        "hu": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (wrapper_p589, gn). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "632": {
+      "primary": "gu",
+      "values": {
+        "gu": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, gu). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            }
+          ]
+        }
+      }
+    },
+    "633": {
+      "primary": "ga",
+      "values": {
+        "ga": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (posthoc_v2, ga). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "634": {
+      "primary": "ca",
+      "values": {
+        "ca": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ca). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            }
+          ]
+        }
+      }
+    },
+    "635": {
+      "primary": "ch",
+      "values": {
+        "ch": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (posthoc_v2, ch). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "646": {
+      "primary": "ki",
+      "values": {
+        "ki": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ki). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "648": {
+      "primary": "ko",
+      "values": {
+        "ko": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ko). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "650": {
+      "primary": "om",
+      "values": {
+        "om": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, om). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "651": {
+      "primary": "lu",
+      "values": {
+        "lu": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, lu). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "652": {
+      "primary": "li",
+      "values": {
+        "li": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, li). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "653": {
+      "primary": "ba",
+      "values": {
+        "ba": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ba). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "654": {
+      "primary": "ma",
+      "values": {
+        "ma": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ma). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04a, contemporary aligned reading, 654 602 538 525 = ma is ie me"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10b, contemporary aligned reading, 654 623 518 543 608 = ma co n du it"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            }
+          ]
+        }
+      }
+    },
+    "655": {
+      "primary": "ne",
+      "values": {
+        "ne": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ne). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.06, contemporary aligned reading, 828 115 655 = re i ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10a, contemporary aligned reading, 2 83 242 655 = r s on ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            }
+          ]
+        }
+      }
+    },
+    "656": {
+      "primary": "ni",
+      "values": {
+        "ni": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ni). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            }
+          ]
+        }
+      }
+    },
+    "659": {
+      "primary": "ce",
+      "values": {
+        "ce": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ce). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.10c, contemporary aligned reading, 659 536 = ce de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            }
+          ]
+        }
+      }
+    },
+    "660": {
+      "primary": "ge",
+      "values": {
+        "ge": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ge). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04b, contemporary aligned reading, 868 534 518 660 2 630 = un da n ge r no"
+            }
+          ]
+        }
+      }
+    },
+    "661": {
+      "primary": "fi",
+      "values": {
+        "fi": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, fi). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "663": {
+      "primary": "nu",
+      "values": {
+        "nu": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (wrapper_p589, ho). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "664": {
+      "primary": "ma",
+      "values": {
+        "ma": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ma). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "668": {
+      "primary": "bo",
+      "values": {
+        "bo": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554_corrected); #1496 SIGN-MAP.tsv (wrapper_p589, a). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17a, contemporary aligned reading, 668 14 = bo e"
+            }
+          ]
+        }
+      }
+    },
+    "682": {
+      "primary": "la",
+      "values": {
+        "la": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, la). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19a, contemporary aligned reading, 534 518 83 682 = da n s la"
+            }
+          ]
+        }
+      }
+    },
+    "683": {
+      "primary": "le",
+      "values": {
+        "le": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, le). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18b, contemporary aligned reading, 518 630 826 48 683 = n no ra b le"
+            }
+          ]
+        }
+      }
+    },
+    "684": {
+      "primary": "lo",
+      "values": {
+        "lo": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, lo). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "686": {
+      "primary": "et",
+      "values": {
+        "et": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, et). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            }
+          ]
+        }
+      }
+    },
+    "688": {
+      "primary": "be",
+      "values": {
+        "be": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, be). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "690": {
+      "primary": "bi",
+      "values": {
+        "bi": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, bi). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "692": {
+      "primary": "eu",
+      "values": {
+        "eu": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, eu). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "801": {
+      "primary": "pa",
+      "values": {
+        "pa": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, pa). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.16, contemporary aligned reading, 626 608 801 2 88 184 = fa it pa r t d"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p585.02-03/589.01, contemporary aligned reading, 603 540 88 531 518 536 801 2 88 536 269 = av an t mo n de pa r t de naples"
+            }
+          ]
+        }
+      }
+    },
+    "804": {
+      "primary": "pe",
+      "values": {
+        "pe": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, pe). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            }
+          ]
+        }
+      }
+    },
+    "811": {
+      "primary": "pl",
+      "values": {
+        "pl": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (crib_p518, pl). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            }
+          ]
+        }
+      }
+    },
+    "814": {
+      "primary": "po",
+      "values": {
+        "po": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, po). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            }
+          ]
+        }
+      }
+    },
+    "818": {
+      "primary": "pu",
+      "values": {
+        "pu": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (posthoc_v2, pu). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "823": {
+      "primary": "qu",
+      "values": {
+        "qu": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, qu). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.12b, contemporary aligned reading, 823 115 = qu i"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            }
+          ]
+        }
+      }
+    },
+    "826": {
+      "primary": "ra",
+      "values": {
+        "ra": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ra). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18b, contemporary aligned reading, 518 630 826 48 683 = n no ra b le"
+            }
+          ]
+        }
+      }
+    },
+    "828": {
+      "primary": "re",
+      "values": {
+        "re": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, re). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.06, contemporary aligned reading, 828 115 655 = re i ne"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.13a, contemporary aligned reading, 531 518 88 504 83 610 828 659 = mo n t in s pi re ce"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15a, contemporary aligned reading, 591 544 828 = en di re"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.18a, contemporary aligned reading, 14 88 828 88 2 612 = e t re t r es"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.20, contemporary aligned reading, 828 623 518 522 602 839 = re co n na is sa"
+            }
+          ]
+        }
+      }
+    },
+    "831": {
+      "primary": "ri",
+      "values": {
+        "ri": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ri). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.01, contemporary aligned reading, 250 504 88 831 632 612 536 = les in t ri gu es de"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.14, contemporary aligned reading, 839 518 83 831 = sa n s ri"
+            }
+          ]
+        }
+      }
+    },
+    "838": {
+      "primary": "ro",
+      "values": {
+        "ro": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ro). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p586 row17 838 88 532 / next row 83 88 2 5 = rotmistrz, clear wrapper p589 "
+            }
+          ]
+        }
+      }
+    },
+    "839": {
+      "primary": "sa",
+      "values": {
+        "sa": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, sa). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09a, contemporary aligned reading, 839 518 83 = sa n s"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.14, contemporary aligned reading, 839 518 83 831 = sa n s ri"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.20, contemporary aligned reading, 828 623 518 522 602 839 = re co n na is sa"
+            }
+          ]
+        }
+      }
+    },
+    "841": {
+      "primary": "se",
+      "values": {
+        "se": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, se). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.08, contemporary aligned reading, 10 841 83 = au se s"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.15b, contemporary aligned reading, 83 502 523 841 2 = s am mu se r"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.19b, contemporary aligned reading, 59 242 841 536 630 88 828 18 180 = p on se de no t re roi ie"
+            }
+          ]
+        }
+      }
+    },
+    "842": {
+      "primary": "si",
+      "values": {
+        "si": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, si). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p587 row10 842 180 655 = si je ne, clear wrapper p589 final lines (si je ne reçois pas)"
+            }
+          ]
+        }
+      }
+    },
+    "843": {
+      "primary": "so",
+      "values": {
+        "so": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, so). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "846": {
+      "primary": "su",
+      "values": {
+        "su": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, su). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "850": {
+      "primary": "ta",
+      "values": {
+        "ta": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ta). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            }
+          ]
+        }
+      }
+    },
+    "851": {
+      "primary": "te",
+      "values": {
+        "te": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, te). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            }
+          ]
+        }
+      }
+    },
+    "852": {
+      "primary": "ti",
+      "values": {
+        "ti": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, ti). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "853": {
+      "primary": "to",
+      "values": {
+        "to": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, to). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            }
+          ]
+        }
+      }
+    },
+    "855": {
+      "primary": "u",
+      "values": {
+        "u": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, u). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "858": {
+      "primary": "m",
+      "values": {
+        "m": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, m). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "868": {
+      "primary": "un",
+      "values": {
+        "un": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, un). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.04b, contemporary aligned reading, 868 534 518 660 2 630 = un da n ge r no"
+            }
+          ]
+        }
+      }
+    },
+    "869": {
+      "primary": "up",
+      "values": {
+        "up": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, up). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "881": {
+      "primary": "ur",
+      "values": {
+        "ur": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ur). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.02, contemporary aligned reading, 623 881 45 538 35 88 828 83 623 122 523 655 83 682 = co ur son ie i t re s co m mu ne s la"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.09b, contemporary aligned reading, 623 881 831 2 116 512 518 831 83 823 222 804 = co ur ri r au cu n ri s qu e pe"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.11b, contemporary aligned reading, 814 881 654 801 88 2 180 531 = po ur ma pa t r ie mo"
+            }
+          ]
+        }
+      }
+    },
+    "882": {
+      "primary": "us",
+      "values": {
+        "us": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, us). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.03, contemporary aligned reading, 35 655 26 591 536 64 811 882 184 868 99 654 = i ne a en de ja pl us d un a ma"
+            }
+          ]
+        }
+      }
+    },
+    "888": {
+      "primary": "ux",
+      "values": {
+        "ux": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, ux). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "890": {
+      "primary": "ve",
+      "values": {
+        "ve": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ve). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps90 p586 row12 same ouvert alignment"
+            }
+          ]
+        }
+      }
+    },
+    "891": {
+      "primary": "va",
+      "values": {
+        "va": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, va). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "892": {
+      "primary": "ut",
+      "values": {
+        "ut": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ut). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.17b, contemporary aligned reading, 823 14 823 115 655 804 892 823 14 122 = qu e qu i ne pe ut qu e m"
+            }
+          ]
+        }
+      }
+    },
+    "895": {
+      "primary": "vo",
+      "values": {
+        "vo": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, vo). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "901": {
+      "primary": "vi",
+      "values": {
+        "vi": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, vi). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.05, contemporary aligned reading, 591 21 901 850 518 88 3 510 536 682 = en e vi ta n t l amour de la"
+            }
+          ]
+        }
+      }
+    },
+    "908": {
+      "primary": "ye",
+      "values": {
+        "ye": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, ye). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "949": {
+      "primary": "qu",
+      "values": {
+        "qu": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (wrapper_p589, qu). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "962": {
+      "primary": "que",
+      "values": {
+        "que": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (sibling_4554); #1496 SIGN-MAP.tsv (train_v1, que). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "95": {
+      "primary": "argent",
+      "values": {
+        "argent": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "135": {
+      "primary": "or",
+      "values": {
+        "or": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "314": {
+      "primary": "monsieur",
+      "values": {
+        "monsieur": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (crib_p518); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.04, contemporary aligned reading, 518 88 683 536 2 656 605 148 14 851 314 634 = n t le de r ni er a e te monsieur ca"
+            }
+          ]
+        }
+      }
+    },
+    "362": {
+      "primary": "jour",
+      "values": {
+        "jour": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "580": {
+      "primary": "ar",
+      "values": {
+        "ar": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "645": {
+      "primary": "ex",
+      "values": {
+        "ex": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "662": {
+      "primary": "gi",
+      "values": {
+        "gi": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (crib_p518); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            }
+          ]
+        }
+      }
+    },
+    "695": {
+      "primary": "fait",
+      "values": {
+        "fait": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "806": {
+      "primary": "pere",
+      "values": {
+        "pere": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "961": {
+      "primary": "qui",
+      "values": {
+        "qui": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "963": {
+      "primary": "quel",
+      "values": {
+        "quel": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "P",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (multi_4555_n_ge_2); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "7": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "P",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            },
+            {
+              "grade": "P",
+              "source": "rkps90 p633 cipher row containing 83 701 7 650 122 / 612 83 = sommes; and p634 near end 630 79 7 882 = nous (visually verified repeated placement reported by PR #1500). Exact 7 only; no blanket 7-prefix hypothesis."
+            }
+          ]
+        }
+      }
+    },
+    "70": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "71": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "72": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "73": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "74": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "75": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "77": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "78": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "79": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "700": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "701": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "702": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "707": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "709": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "710": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "712": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "730": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "736": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "739": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "740": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "745": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "749": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "756": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "770": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "773": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "786": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "790": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "791": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "797": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "798": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "799": {
+      "primary": "∅",
+      "values": {
+        "∅": {
+          "grade": "E",
+          "evidence": [
+            {
+              "grade": "E",
+              "source": "Cyphersolver open PR #1500 SIGN-MAP.tsv (null_7prefix); #1496 SIGN-MAP.tsv (, ). Prior candidate key, not a surviving key sheet."
+            }
+          ]
+        }
+      }
+    },
+    "185": {
+      "primary": "envoyé",
+      "values": {
+        "envoyé": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p518.05, contemporary aligned reading, 804 662 823 115 612 88 185 99 233 683 16 682 = pe gi qu i es t envoyé a turin le roi la"
+            }
+          ]
+        }
+      }
+    },
+    "226": {
+      "primary": "imperatrice",
+      "values": {
+        "imperatrice": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.02, contemporary aligned reading, 853 892 130 826 115 518 184 828 536 3 226 686 = to ut c ra i n d re de l imperatrice et"
+            }
+          ]
+        }
+      }
+    },
+    "360": {
+      "primary": "espagne",
+      "values": {
+        "espagne": {
+          "grade": "D",
+          "evidence": [
+            {
+              "grade": "D",
+              "source": "rkps 90 PDF p519.03, contemporary aligned reading, 543 18 184 360 = du roi d espagne"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "extension_source": "key_extensions.tsv (attested sibling values; base key.json unchanged)"
+}

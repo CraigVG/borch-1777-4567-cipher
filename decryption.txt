@@ -1,0 +1,15 @@
+p161.01	842 683 18 184 360 25 688 8 ?336 531 518 15 831 222
+      	si | le | roi | d | espagne | ou | be | re/reine | [?336] | mo/ho | n | g | ri | e
+      	sileroidespagneoubereine?mongrie
+p161.02	563 828 518 184 49 504 88 831 632 21 7 CLEAR{nous ne vous} 828
+      	[563] | re | n | d | [49] | in | t | ri | gu | e | ∅ | CLEAR{nous ne vous} | re
+      	?rend?intrigue∅<CLEAR>re
+p161.03	890 8 838 242 83 811 882 242 CLEAR{vous fera} 591 623 4 828 2 534
+      	ve | re/reine | ro | on | s | pl | us | on | CLEAR{vous fera} | en | co | f | re | r | da
+      	vereineroonspluson<CLEAR>encofrerda
+p161.04	118 83 868 14 946 841 130 828 851 CLEAR{ou on vous enverra au}
+      	[118] | s | un | e | [946] | se | c | re | te | CLEAR{ou on vous enverra au}
+      	?sune?secrete<CLEAR>
+p161.05	669 ?518 184 536 688 525 2
+      	[669] | [?518] | d | de | be | me | r
+      	??ddebemer

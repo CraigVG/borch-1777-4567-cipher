@@ -1,0 +1,11 @@
+{
+  "cipher_words": 24,
+  "sure": 15,
+  "holes": 9,
+  "direct_only": 15,
+  "sure_pct": 62.5,
+  "threshold_95pct_words": 23,
+  "status": "read in part",
+  "groups": 56,
+  "counted_content_groups": 55
+}

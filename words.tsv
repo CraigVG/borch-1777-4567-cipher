@@ -1,0 +1,25 @@
+word	location	groups	status	count	evidence
+si	p161.01:1–p161.01:1	842	sure	1	si:D
+le	p161.01:2–p161.01:2	683	sure	1	le:D
+roi	p161.01:3–p161.01:3	18	sure	1	roi:D
+d'Espagne	p161.01:4–p161.01:5	184 360	sure	1	d:D espagne:D
+ou	p161.01:6–p161.01:6	25	sure	1	ou:D
+la	p161.01:7–p161.01:7	688	hole	1	be
+reine	p161.01:8–p161.01:8	8	sure	1	reine:D
+de	p161.01:9–p161.01:9	?336	hole	1	[?336]
+Hongrie	p161.01:10–p161.01:14	531 518 15 831 222	sure	1	ho:D n:D g:D ri:D e:D
+prend	p161.02:1–p161.02:4	563 828 518 184	hole	1	[563] re n d
+cette	p161.02:5–p161.02:5	49	hole	1	[49]
+intrigue	p161.02:6–p161.02:10	504 88 831 632 21	sure	1	in:D t:D ri:D gu:D e:D
+reverrons	p161.02:13–p161.03:5	828 890 8 838 242 83	hole	1	re ve re/reine ro on s
+plus	p161.03:6–p161.03:7	811 882	sure	1	pl:D us:D
+on	p161.03:8–p161.03:8	242	sure	1	on:D
+encofrer	p161.03:10–p161.03:14	591 623 4 828 2	sure	1	en:D co:D f:D re:D r:D
+dans	p161.03:15–p161.04:2	534 118 83	hole	1	da [118] s
+une	p161.04:3–p161.04:4	868 14	sure	1	un:D e:D
+prison	p161.04:5–p161.04:5	946	hole	1	[946]
+secrete	p161.04:6–p161.04:9	841 130 828 851	sure	1	se:D c:D re:D te:D
+fond	p161.05:1–p161.05:3	669 ?518 184	hole	1	[669] [?518] d
+de	p161.05:4–p161.05:4	536	sure	1	de:D
+la	p161.05:5–p161.05:5	688	hole	1	be
+mer	p161.05:6–p161.05:7	525 2	sure	1	me:D r:D

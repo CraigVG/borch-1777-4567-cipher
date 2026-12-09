@@ -1,0 +1,9 @@
+# Blind transcription of catalogue 4567 (Jan Borch to Michał Borch, 8 June 1777; Ossolineum rkps96 p.161 / fol.93v)
+# Source image: data/093e/4567/tgt161.jpg (SHA-256: bbda87fbfc06a41748d48549898d9650f9fefcf2c6f0dba992b8c3d6adfb50a4)
+# Five-line mixed French cipher passage following Polish "do Cyfry uciekam się. Król mi powiedział:" and preceding Polish "Ja od siebie przydaię zaklinanie".
+# Blotted/overwritten digits marked with leading '?': p161.01 #9 (?336, first two digits heavily blotted before 6); p161.05 #2 (?518, first digit blotted/overwritten 5 before 18). Note p161.05 #4 (536) also has a heavy stroke at the bottom-left of 5, though the open upper bay and cap of 5 remain legible.
+p161.01	842 683 18 184 360 25 688 8 ?336 531 518 15 831 222
+p161.02	563 828 518 184 49 504 88 831 632 21 7 CLEAR{nous ne vous} 828
+p161.03	890 8 838 242 83 811 882 242 CLEAR{vous fera} 591 623 4 828 2 534
+p161.04	118 83 868 14 946 841 130 828 851 CLEAR{ou on vous enverra au}
+p161.05	669 ?518 184 536 688 525 2

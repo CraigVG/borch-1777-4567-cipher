@@ -1,0 +1,28 @@
+{
+  "target": "4567 (Jan Borch to Michał Borch, Warsaw, 8 June 1777; Ossolineum rkps96 p.161 / fol.93v)",
+  "blind_transcription_sha256": "79a5d0c249e39493f25a869798172fba7a38890d74f4e3376ca5615f52e5a3c0",
+  "codex_transcription_sha256": "344f8706d467c3a076e54ee818e56e1926812b8de2bef2ef800962f4e08d26d4",
+  "lines": 5,
+  "cipher_tokens_carbon": 56,
+  "cipher_tokens_codex": 56,
+  "exact_literal_matches": 54,
+  "exact_literal_agreement_pct": 96.43,
+  "non_blot_digit_matches_stripping_doubt_flag": "55/55 (100.00%)",
+  "clear_french_bridges_exact_match": "3/3 (9/9 clear French words)",
+  "disagreements": [
+    {
+      "location": "161.01:9",
+      "carbon_blind": "?336",
+      "codex": "BLOT1",
+      "note": "Both mark the heavily blotted 3-digit group after 8; Carbon records visible final 6 and rounded arches (?336), Codex writes opaque placeholder BLOT1. Hole ([?de]) in both.",
+      "crop": "crops/d01_161.01_t09_q336_vs_BLOT1.png"
+    },
+    {
+      "location": "161.05:2",
+      "carbon_blind": "?518",
+      "codex": "518",
+      "note": "Carbon prefixes ? on 518 because the initial digit 5 is heavily re-inked/overwritten; underlying digits 518 agree. Inside 669 [?]518 184 ([?fond]), already a hole due to unvalued 669; 0 count impact.",
+      "crop": "crops/d02_161.05_t02_q518_vs_518.png"
+    }
+  ]
+}
